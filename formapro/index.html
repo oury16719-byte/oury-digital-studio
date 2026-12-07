@@ -1,0 +1,1937 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FormaPro Academy - Centre de formation professionnelle. Développez vos compétences en technologie, marketing, design et entrepreneuriat.">
+<title>FormaPro Academy | Formez-vous. Évoluez. Réussissez.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+  --black:#080d17;
+  --dark:#0d1728;
+  --dark2:#13223a;
+  --blue:#1769e0;
+  --blue2:#65a5ff;
+  --white:#fff;
+  --muted:#8c99ac;
+  --light:#f4f7fc;
+  --font:'DM Sans',sans-serif;
+  --heading:'Space Grotesk',sans-serif;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:var(--font);
+  color:var(--black);
+  background:white;
+  overflow-x:hidden;
+}
+
+a {text-decoration:none;color:inherit;}
+img {width:100%;display:block;object-fit:cover;}
+button,input,textarea,select {font-family:inherit;}
+.container {width:min(1180px,90%);margin:auto;}
+section {scroll-margin-top:85px;}
+
+.section {padding:100px 0;}
+
+.section-label {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--blue);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:17px;
+}
+
+.section-label:before {
+  content:'';
+  width:26px;
+  height:2px;
+  background:var(--blue);
+}
+
+.section-heading {margin-bottom:48px;}
+
+.section-heading h2 {
+  font-family:var(--heading);
+  font-size:clamp(33px,5vw,52px);
+  line-height:1.15;
+  letter-spacing:-2px;
+}
+
+.section-heading p {
+  color:#7d899a;
+  font-size:13px;
+  line-height:1.9;
+  max-width:570px;
+  margin-top:15px;
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:11px;
+  padding:16px 25px;
+  border-radius:5px;
+  font-size:12px;
+  font-weight:700;
+  transition:.3s;
+  border:0;
+  cursor:pointer;
+}
+
+.btn-primary {background:var(--blue);color:white;}
+.btn-primary:hover {
+  background:#3786f5;
+  transform:translateY(-3px);
+  box-shadow:0 12px 30px #1769e044;
+}
+
+.btn-outline {
+  border:1px solid #ffffff55;
+  color:white;
+}
+
+.btn-outline:hover {
+  background:white;
+  color:var(--black);
+}
+
+/* NAVIGATION */
+
+header {
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+  transition:.3s;
+  border-bottom:1px solid #ffffff12;
+}
+
+header.scrolled {
+  background:#080d17f5;
+  backdrop-filter:blur(15px);
+  box-shadow:0 5px 30px #0003;
+}
+
+.navbar {
+  height:82px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo {
+  font-family:var(--heading);
+  font-size:21px;
+  font-weight:700;
+  letter-spacing:-1px;
+  color:white;
+}
+
+.logo span {color:var(--blue2);}
+
+.logo-symbol {
+  display:inline-grid;
+  place-items:center;
+  background:var(--blue);
+  width:33px;
+  height:33px;
+  border-radius:7px;
+  margin-right:7px;
+  font-size:16px;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:27px;
+  list-style:none;
+}
+
+.nav-links a {
+  color:#d0d9e7;
+  font-size:11px;
+  transition:.3s;
+}
+
+.nav-links a:hover {color:var(--blue2);}
+
+.nav-cta {
+  background:var(--blue);
+  color:white!important;
+  padding:13px 19px;
+  border-radius:4px;
+}
+
+.menu-toggle {
+  display:none;
+  font-size:23px;
+  color:white;
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height:760px;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  background:
+    linear-gradient(90deg,#080d17f5 0%,#080d17d9 48%,#080d1740 100%),
+    url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=2200&q=90') center/cover;
+}
+
+.hero:after {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:radial-gradient(ellipse at 75% 50%,transparent 10%,#080d1740 75%);
+}
+
+.hero-content {
+  position:relative;
+  z-index:2;
+  max-width:780px;
+  color:white;
+  padding-top:70px;
+  animation:fadeUp 1s ease;
+}
+
+.hero-badge {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 15px;
+  border:1px solid #65a5ff55;
+  border-radius:50px;
+  background:#1769e025;
+  color:#a6caff;
+  font-size:10px;
+  letter-spacing:2px;
+  margin-bottom:27px;
+}
+
+.hero-badge i {color:#54dda0;}
+
+.hero h1 {
+  font-family:var(--heading);
+  font-size:clamp(48px,7vw,83px);
+  line-height:1.07;
+  letter-spacing:-4px;
+}
+
+.hero h1 span {
+  color:transparent;
+  background:linear-gradient(100deg,#4c91ff,#b2d4ff);
+  background-clip:text;
+  -webkit-background-clip:text;
+}
+
+.hero-description {
+  max-width:570px;
+  color:#bdc9d9;
+  font-size:14px;
+  line-height:1.9;
+  margin:25px 0 32px;
+}
+
+.hero-buttons {
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+.hero-bottom {
+  display:flex;
+  gap:35px;
+  align-items:center;
+  margin-top:60px;
+}
+
+.hero-stat strong {
+  display:block;
+  font-family:var(--heading);
+  font-size:23px;
+}
+
+.hero-stat span {
+  font-size:9px;
+  color:#a4b2c5;
+  letter-spacing:1px;
+}
+
+.hero-divider {
+  height:38px;
+  width:1px;
+  background:#ffffff35;
+}
+
+/* PRESENTATION */
+
+.presentation {background:white;}
+
+.presentation-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:75px;
+  align-items:center;
+}
+
+.presentation-image {
+  position:relative;
+}
+
+.presentation-image img {
+  height:480px;
+  border-radius:7px;
+}
+
+.experience-box {
+  position:absolute;
+  bottom:25px;
+  right:-20px;
+  background:var(--blue);
+  color:white;
+  padding:24px 28px;
+  border-radius:5px;
+  box-shadow:0 10px 30px #1769e044;
+}
+
+.experience-box strong {
+  font-family:var(--heading);
+  font-size:32px;
+  display:block;
+}
+
+.experience-box span {
+  font-size:10px;
+  letter-spacing:1px;
+}
+
+.presentation-content h2 {
+  font-family:var(--heading);
+  font-size:43px;
+  line-height:1.2;
+  letter-spacing:-2px;
+  margin-bottom:20px;
+}
+
+.presentation-content > p {
+  color:#7d8999;
+  font-size:13px;
+  line-height:1.9;
+  margin-bottom:25px;
+}
+
+.presentation-points {
+  display:grid;
+  gap:17px;
+  margin-bottom:30px;
+}
+
+.presentation-point {
+  display:flex;
+  gap:13px;
+  align-items:center;
+  font-size:12px;
+  font-weight:600;
+}
+
+.presentation-point i {color:var(--blue);}
+
+/* STATS */
+
+.stats {
+  background:var(--dark);
+  padding:50px 0;
+  color:white;
+}
+
+.stats-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+}
+
+.stat {
+  text-align:center;
+  border-right:1px solid #ffffff20;
+}
+
+.stat:last-child {border:0;}
+
+.stat h3 {
+  font-family:var(--heading);
+  font-size:45px;
+  color:#75adff;
+}
+
+.stat p {
+  color:#a8b5c7;
+  font-size:11px;
+  letter-spacing:2px;
+  margin-top:7px;
+}
+
+/* FORMATIONS */
+
+.formations {background:var(--light);}
+
+.formations-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:23px;
+}
+
+.formation-card {
+  background:white;
+  border-radius:6px;
+  overflow:hidden;
+  box-shadow:0 8px 30px #10213a08;
+  transition:.4s;
+}
+
+.formation-card:hover {
+  transform:translateY(-8px);
+  box-shadow:0 18px 40px #10213a15;
+}
+
+.formation-image {
+  height:205px;
+  position:relative;
+  overflow:hidden;
+}
+
+.formation-image img {
+  height:100%;
+  transition:.6s;
+}
+
+.formation-card:hover .formation-image img {
+  transform:scale(1.07);
+}
+
+.formation-icon {
+  position:absolute;
+  bottom:15px;
+  left:18px;
+  width:43px;
+  height:43px;
+  background:var(--blue);
+  color:white;
+  display:grid;
+  place-items:center;
+  border-radius:5px;
+  font-size:18px;
+}
+
+.formation-body {padding:23px;}
+
+.formation-tag {
+  color:var(--blue);
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+.formation-body h3 {
+  font-family:var(--heading);
+  font-size:19px;
+  margin:10px 0;
+}
+
+.formation-body p {
+  font-size:12px;
+  color:#7e8a9b;
+  line-height:1.8;
+  min-height:65px;
+}
+
+.formation-meta {
+  display:flex;
+  gap:20px;
+  padding:17px 0;
+  border-top:1px solid #edf0f4;
+  border-bottom:1px solid #edf0f4;
+  margin-top:17px;
+  color:#7e8999;
+  font-size:10px;
+}
+
+.formation-meta i {
+  color:var(--blue);
+  margin-right:5px;
+}
+
+.formation-link {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:var(--blue);
+  font-size:11px;
+  font-weight:700;
+  margin-top:18px;
+}
+
+/* FORMATEURS */
+
+.trainers {background:white;}
+
+.trainers-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.trainer-card {
+  text-align:center;
+  padding-bottom:25px;
+  background:#f7f9fc;
+  border-radius:6px;
+  overflow:hidden;
+  transition:.3s;
+}
+
+.trainer-card:hover {transform:translateY(-7px);}
+
+.trainer-image {
+  height:300px;
+  overflow:hidden;
+}
+
+.trainer-image img {
+  height:100%;
+  transition:.5s;
+}
+
+.trainer-card:hover .trainer-image img {transform:scale(1.05);}
+
+.trainer-info {padding:23px 15px 0;}
+
+.trainer-info h3 {
+  font-family:var(--heading);
+  font-size:18px;
+  margin-bottom:7px;
+}
+
+.trainer-info p {
+  color:var(--blue);
+  font-size:11px;
+  font-weight:700;
+}
+
+.trainer-info span {
+  display:block;
+  font-size:10px;
+  color:#8994a4;
+  margin-top:10px;
+}
+
+/* WHY CHOOSE */
+
+.why {
+  background:
+    radial-gradient(ellipse at 85% 30%,#1769e033,transparent 45%),
+    var(--dark);
+  color:white;
+}
+
+.why-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.why-content h2 {
+  font-family:var(--heading);
+  font-size:43px;
+  letter-spacing:-2px;
+  line-height:1.2;
+  margin-bottom:20px;
+}
+
+.why-content > p {
+  color:#a0aec1;
+  font-size:13px;
+  line-height:1.9;
+  margin-bottom:30px;
+}
+
+.why-list {
+  display:grid;
+  gap:22px;
+}
+
+.why-item {
+  display:flex;
+  gap:15px;
+  align-items:flex-start;
+}
+
+.why-icon {
+  width:44px;
+  height:44px;
+  flex-shrink:0;
+  background:#1769e033;
+  color:#78b1ff;
+  display:grid;
+  place-items:center;
+  border-radius:6px;
+}
+
+.why-item h4 {font-size:13px;margin-bottom:6px;}
+.why-item p {font-size:11px;color:#91a0b5;line-height:1.7;}
+
+.why-visual {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+
+.why-visual img {
+  height:210px;
+  border-radius:6px;
+}
+
+.why-visual img:nth-child(2) {margin-top:35px;}
+.why-visual img:nth-child(3) {margin-top:-35px;}
+
+/* TEMOIGNAGES */
+
+.testimonials {background:var(--light);}
+
+.testimonial-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:23px;
+}
+
+.testimonial-card {
+  background:white;
+  padding:30px;
+  border-radius:6px;
+  box-shadow:0 7px 25px #00000006;
+}
+
+.stars {
+  color:#e5ac3e;
+  font-size:13px;
+  margin-bottom:18px;
+}
+
+.testimonial-card > p {
+  font-size:12px;
+  line-height:1.9;
+  color:#748194;
+  margin-bottom:25px;
+}
+
+.testimonial-client {
+  display:flex;
+  gap:13px;
+  align-items:center;
+}
+
+.client-avatar {
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#e8f1ff;
+  color:var(--blue);
+}
+
+.testimonial-client h4 {font-size:12px;}
+.testimonial-client span {font-size:10px;color:#929dac;}
+
+/* GALERIE */
+
+.gallery-grid {
+  display:grid;
+  grid-template-columns:1.2fr 1fr 1fr;
+  grid-template-rows:210px 210px;
+  gap:14px;
+}
+
+.gallery-item {
+  position:relative;
+  overflow:hidden;
+  border-radius:5px;
+}
+
+.gallery-item:first-child {grid-row:span 2;}
+
+.gallery-item img {
+  height:100%;
+  transition:.6s;
+}
+
+.gallery-item:hover img {transform:scale(1.08);}
+
+.gallery-item:after {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(transparent 50%,#0008);
+}
+
+/* PREINSCRIPTION */
+
+.registration {
+  background:
+    radial-gradient(ellipse at 80% 20%,#1769e040,transparent 50%),
+    var(--dark);
+  color:white;
+}
+
+.registration-grid {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:70px;
+  align-items:center;
+}
+
+.registration-content h2 {
+  font-family:var(--heading);
+  font-size:45px;
+  line-height:1.2;
+  letter-spacing:-2px;
+  margin-bottom:20px;
+}
+
+.registration-content > p {
+  color:#a1afc2;
+  font-size:13px;
+  line-height:1.9;
+  margin-bottom:30px;
+}
+
+.registration-benefits {
+  display:grid;
+  gap:17px;
+}
+
+.registration-benefits div {
+  display:flex;
+  gap:12px;
+  align-items:center;
+  font-size:12px;
+}
+
+.registration-benefits i {color:#68a8ff;}
+
+.registration-form {
+  background:white;
+  color:var(--black);
+  padding:35px;
+  border-radius:7px;
+  box-shadow:0 20px 60px #0003;
+}
+
+.registration-form h3 {
+  font-family:var(--heading);
+  font-size:23px;
+  margin-bottom:7px;
+}
+
+.registration-form > p {
+  font-size:11px;
+  color:#8994a3;
+  margin-bottom:25px;
+}
+
+.form-row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+
+.form-group {margin-bottom:17px;}
+
+.form-group label {
+  display:block;
+  font-size:10px;
+  font-weight:700;
+  color:#596579;
+  margin-bottom:8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width:100%;
+  padding:14px;
+  border:1px solid #e1e6ed;
+  border-radius:4px;
+  background:#f9fafc;
+  color:#202b3b;
+  font-size:11px;
+  outline:none;
+  transition:.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color:var(--blue);
+  background:white;
+}
+
+.form-group textarea {
+  height:85px;
+  resize:vertical;
+}
+
+.registration-form button {
+  width:100%;
+}
+
+/* CONTACT */
+
+.contact {background:white;}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:70px;
+}
+
+.contact-content h2 {
+  font-family:var(--heading);
+  font-size:43px;
+  line-height:1.2;
+  letter-spacing:-2px;
+  margin-bottom:18px;
+}
+
+.contact-content > p {
+  color:#8490a0;
+  font-size:13px;
+  line-height:1.9;
+}
+
+.contact-details {
+  display:grid;
+  gap:23px;
+  margin-top:35px;
+}
+
+.contact-item {
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.contact-icon {
+  width:47px;
+  height:47px;
+  display:grid;
+  place-items:center;
+  background:#eaf2ff;
+  color:var(--blue);
+  border-radius:5px;
+}
+
+.contact-item h4 {font-size:12px;margin-bottom:5px;}
+.contact-item p {font-size:11px;color:#8793a3;}
+
+.contact-form {
+  padding:35px;
+  background:var(--light);
+  border-radius:7px;
+}
+
+.contact-form h3 {
+  font-family:var(--heading);
+  font-size:23px;
+  margin-bottom:23px;
+}
+
+.contact-form button {width:100%;}
+
+/* FOOTER */
+
+footer {
+  background:#070c15;
+  color:white;
+  padding:65px 0 25px;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr 1fr;
+  gap:40px;
+  padding-bottom:45px;
+}
+
+.footer-brand p {
+  color:#8996a9;
+  font-size:11px;
+  line-height:1.9;
+  max-width:270px;
+  margin-top:18px;
+}
+
+.footer-column h4 {
+  font-family:var(--heading);
+  font-size:13px;
+  margin-bottom:22px;
+}
+
+.footer-column a {
+  display:block;
+  color:#929eb0;
+  font-size:11px;
+  margin-bottom:15px;
+  transition:.3s;
+}
+
+.footer-column a:hover {color:var(--blue2);}
+
+.footer-socials {
+  display:flex;
+  gap:10px;
+  margin-top:20px;
+}
+
+.footer-socials a {
+  width:34px;
+  height:34px;
+  display:grid;
+  place-items:center;
+  background:#152239;
+  border-radius:5px;
+  transition:.3s;
+}
+
+.footer-socials a:hover {background:var(--blue);}
+
+.footer-bottom {
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  border-top:1px solid #ffffff16;
+  padding-top:23px;
+  color:#718097;
+  font-size:10px;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float {
+  position:fixed;
+  right:24px;
+  bottom:24px;
+  z-index:999;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  background:#19bf73;
+  color:white;
+  display:grid;
+  place-items:center;
+  font-size:28px;
+  box-shadow:0 5px 25px #19bf7350;
+  animation:pulse 2s infinite;
+  transition:.3s;
+}
+
+.whatsapp-float:hover {transform:scale(1.1);}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+  from {opacity:0;transform:translateY(35px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+@keyframes pulse {
+  0%,100% {box-shadow:0 0 0 0 #19bf7350;}
+  50% {box-shadow:0 0 0 14px #19bf7300;}
+}
+
+.reveal {
+  opacity:0;
+  transform:translateY(30px);
+  transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px) {
+  .nav-links {gap:15px;}
+  .nav-links a {font-size:10px;}
+  .formations-grid {grid-template-columns:repeat(2,1fr);}
+  .footer-grid {grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:700px) {
+  .navbar {height:72px;}
+  .menu-toggle {display:block;}
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:72px;
+    left:0;
+    width:100%;
+    background:#080d17;
+    padding:15px 5% 25px;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+  }
+
+  .nav-links.active {display:flex;}
+  .nav-links li {padding:14px 0;}
+  .nav-cta {display:block;text-align:center;}
+
+  .hero {min-height:760px;height:auto;}
+  .hero-content {padding-top:115px;}
+  .hero h1 {font-size:clamp(45px,11vw,65px);letter-spacing:-3px;}
+  .hero-description {font-size:12px;}
+  .hero-bottom {gap:17px;margin-top:45px;}
+  .hero-stat strong {font-size:19px;}
+  .hero-stat span {font-size:8px;}
+
+  .section {padding:75px 0;}
+
+  .presentation-grid,
+  .why-grid,
+  .registration-grid,
+  .contact-grid {grid-template-columns:1fr;gap:40px;}
+
+  .presentation-image img {height:340px;}
+  .experience-box {right:10px;}
+
+  .presentation-content h2,
+  .why-content h2,
+  .registration-content h2,
+  .contact-content h2 {font-size:35px;}
+
+  .formations-grid,
+  .trainers-grid,
+  .testimonial-grid {grid-template-columns:1fr;}
+
+  .trainer-image {height:350px;}
+
+  .why-visual img {height:160px;}
+
+  .gallery-grid {
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:200px 160px 160px;
+  }
+
+  .gallery-item:first-child {grid-row:span 2;}
+
+  .registration-form,
+  .contact-form {padding:23px;}
+
+  .footer-grid {grid-template-columns:1fr 1fr;gap:30px 20px;}
+  .footer-bottom {flex-direction:column;}
+}
+
+@media(max-width:420px) {
+  .stats-grid {grid-template-columns:1fr;gap:25px;}
+  .stat {border:0;}
+  .form-row {grid-template-columns:1fr;}
+  .hero-buttons .btn {width:100%;}
+  .hero-bottom {gap:12px;}
+  .hero-stat strong {font-size:17px;}
+  .hero-stat span {font-size:7px;}
+  .footer-grid {grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header id="header">
+  <nav class="navbar container">
+
+    <a href="#accueil" class="logo">
+      <span class="logo-symbol">F</span>FORMA<span>PRO</span> ACADEMY
+    </a>
+
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">Le centre</a></li>
+      <li><a href="#formations">Formations</a></li>
+      <li><a href="#formateurs">Formateurs</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#contact" class="nav-cta">Pré-inscription <i class="fas fa-arrow-right"></i></a></li>
+    </ul>
+
+  </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="accueil">
+  <div class="container">
+
+    <div class="hero-content">
+
+      <div class="hero-badge">
+        <i class="fas fa-circle-check"></i>
+        CENTRE DE FORMATION PROFESSIONNELLE
+      </div>
+
+      <h1>
+        Apprenez aujourd'hui.<br>
+        Construisez votre<br>
+        <span>réussite demain.</span>
+      </h1>
+
+      <p class="hero-description">
+        Développez les compétences qui feront la différence dans votre
+        carrière. FormaPro Academy vous accompagne avec des formations
+        pratiques, des formateurs qualifiés et une pédagogie tournée vers l'avenir.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#formations" class="btn btn-primary">
+          Explorer les formations <i class="fas fa-arrow-right"></i>
+        </a>
+
+        <a href="#apropos" class="btn btn-outline">
+          Découvrir le centre <i class="fas fa-play-circle"></i>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-stat">
+          <strong>3 000+</strong>
+          <span>APPRENANTS</span>
+        </div>
+
+        <div class="hero-divider"></div>
+
+        <div class="hero-stat">
+          <strong>50+</strong>
+          <span>FORMATEURS</span>
+        </div>
+
+        <div class="hero-divider"></div>
+
+        <div class="hero-stat">
+          <strong>25+</strong>
+          <span>PROGRAMMES</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRESENTATION -->
+
+<section class="section presentation" id="apropos">
+  <div class="container presentation-grid">
+
+    <div class="presentation-image reveal">
+      <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1100&q=85" alt="Apprenants dans un centre de formation">
+
+      <div class="experience-box">
+        <strong>100%</strong>
+        <span>ORIENTATION PRATIQUE</span>
+      </div>
+    </div>
+
+    <div class="presentation-content reveal">
+      <div class="section-label">Qui sommes-nous ?</div>
+
+      <h2>La formation qui transforme votre potentiel en compétences.</h2>
+
+      <p>
+        FormaPro Academy est un centre de formation dédié au développement
+        des compétences professionnelles et entrepreneuriales.
+        Nous préparons les apprenants aux réalités du monde du travail
+        grâce à des programmes structurés et adaptés aux besoins du marché.
+      </p>
+
+      <div class="presentation-points">
+        <div class="presentation-point">
+          <i class="fas fa-check-circle"></i>
+          Des formations orientées vers la pratique
+        </div>
+
+        <div class="presentation-point">
+          <i class="fas fa-check-circle"></i>
+          Des formateurs expérimentés
+        </div>
+
+        <div class="presentation-point">
+          <i class="fas fa-check-circle"></i>
+          Des compétences recherchées sur le marché
+        </div>
+
+        <div class="presentation-point">
+          <i class="fas fa-check-circle"></i>
+          Un accompagnement personnalisé
+        </div>
+      </div>
+
+      <a href="#contact" class="btn btn-primary">
+        Rejoindre FormaPro <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- STATISTIQUES -->
+
+<section class="stats">
+  <div class="container stats-grid">
+
+    <div class="stat">
+      <h3>3 000+</h3>
+      <p>APPRENANTS</p>
+    </div>
+
+    <div class="stat">
+      <h3>50+</h3>
+      <p>FORMATEURS</p>
+    </div>
+
+    <div class="stat">
+      <h3>25+</h3>
+      <p>PROGRAMMES</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CATALOGUE -->
+
+<section class="section formations" id="formations">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="section-label">Notre catalogue</div>
+      <h2>Développez des compétences<br>qui ouvrent des portes.</h2>
+      <p>
+        Explorez nos domaines de formation et choisissez le parcours
+        qui correspond à vos ambitions professionnelles.
+      </p>
+    </div>
+
+    <div class="formations-grid">
+
+      <article class="formation-card reveal">
+        <div class="formation-image">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Formation développement web">
+          <div class="formation-icon"><i class="fas fa-code"></i></div>
+        </div>
+        <div class="formation-body">
+          <span class="formation-tag">Technologie</span>
+          <h3>Développement Web</h3>
+          <p>Apprenez à concevoir des sites web modernes, des interfaces interactives et des applications.</p>
+          <div class="formation-meta">
+            <span><i class="fas fa-laptop"></i> Pratique</span>
+            <span><i class="fas fa-certificate"></i> Certificat</span>
+          </div>
+          <a href="#preinscription" class="formation-link">
+            Découvrir le programme <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="formation-card reveal">
+        <div class="formation-image">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85" alt="Formation marketing digital">
+          <div class="formation-icon"><i class="fas fa-bullhorn"></i></div>
+        </div>
+        <div class="formation-body">
+          <span class="formation-tag">Communication</span>
+          <h3>Marketing Digital</h3>
+          <p>Maîtrisez les stratégies digitales, les réseaux sociaux, la publicité et la communication en ligne.</p>
+          <div class="formation-meta">
+            <span><i class="fas fa-laptop"></i> Pratique</span>
+            <span><i class="fas fa-certificate"></i> Certificat</span>
+          </div>
+          <a href="#preinscription" class="formation-link">
+            Découvrir le programme <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="formation-card reveal">
+        <div class="formation-image">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=85" alt="Formation graphisme">
+          <div class="formation-icon"><i class="fas fa-pen-nib"></i></div>
+        </div>
+        <div class="formation-body">
+          <span class="formation-tag">Créativité</span>
+          <h3>Graphisme & Design</h3>
+          <p>Développez votre créativité et apprenez à concevoir des visuels professionnels et des identités graphiques.</p>
+          <div class="formation-meta">
+            <span><i class="fas fa-laptop"></i> Pratique</span>
+            <span><i class="fas fa-certificate"></i> Certificat</span>
+          </div>
+          <a href="#preinscription" class="formation-link">
+            Découvrir le programme <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="formation-card reveal">
+        <div class="formation-image">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Formation bureautique">
+          <div class="formation-icon"><i class="fas fa-file-excel"></i></div>
+        </div>
+        <div class="formation-body">
+          <span class="formation-tag">Compétences professionnelles</span>
+          <h3>Bureautique</h3>
+          <p>Maîtrisez Word, Excel, PowerPoint et les outils indispensables à la productivité professionnelle.</p>
+          <div class="formation-meta">
+            <span><i class="fas fa-laptop"></i> Pratique</span>
+            <span><i class="fas fa-certificate"></i> Certificat</span>
+          </div>
+          <a href="#preinscription" class="formation-link">
+            Découvrir le programme <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="formation-card reveal">
+        <div class="formation-image">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85" alt="Formation intelligence artificielle">
+          <div class="formation-icon"><i class="fas fa-robot"></i></div>
+        </div>
+        <div class="formation-body">
+          <span class="formation-tag">Innovation</span>
+          <h3>IA Générative</h3>
+          <p>Découvrez les outils d'intelligence artificielle et apprenez à les utiliser dans vos activités professionnelles.</p>
+          <div class="formation-meta">
+            <span><i class="fas fa-laptop"></i> Pratique</span>
+            <span><i class="fas fa-certificate"></i> Certificat</span>
+          </div>
+          <a href="#preinscription" class="formation-link">
+            Découvrir le programme <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="formation-card reveal">
+        <div class="formation-image">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85" alt="Formation entrepreneuriat">
+          <div class="formation-icon"><i class="fas fa-lightbulb"></i></div>
+        </div>
+        <div class="formation-body">
+          <span class="formation-tag">Business</span>
+          <h3>Entrepreneuriat</h3>
+          <p>Transformez vos idées en projets concrets et développez les compétences nécessaires pour entreprendre.</p>
+          <div class="formation-meta">
+            <span><i class="fas fa-laptop"></i> Pratique</span>
+            <span><i class="fas fa-certificate"></i> Certificat</span>
+          </div>
+          <a href="#preinscription" class="formation-link">
+            Découvrir le programme <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- FORMATEURS -->
+
+<section class="section trainers" id="formateurs">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="section-label">Notre équipe pédagogique</div>
+      <h2>Apprenez auprès de professionnels.</h2>
+      <p>Des profils qualifiés pour vous transmettre des compétences concrètes et accompagner votre progression.</p>
+    </div>
+
+    <div class="trainers-grid">
+
+      <article class="trainer-card reveal">
+        <div class="trainer-image">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=85" alt="Formateur en développement web">
+        </div>
+        <div class="trainer-info">
+          <h3>Expert Développement</h3>
+          <p>Développement Web</p>
+          <span>Technologies & programmation</span>
+        </div>
+      </article>
+
+      <article class="trainer-card reveal">
+        <div class="trainer-image">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=85" alt="Formatrice en marketing">
+        </div>
+        <div class="trainer-info">
+          <h3>Experte Marketing</h3>
+          <p>Marketing Digital</p>
+          <span>Stratégie & communication</span>
+        </div>
+      </article>
+
+      <article class="trainer-card reveal">
+        <div class="trainer-image">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=85" alt="Formateur en entrepreneuriat">
+        </div>
+        <div class="trainer-info">
+          <h3>Consultant Business</h3>
+          <p>Entrepreneuriat</p>
+          <span>Gestion & stratégie d'entreprise</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI NOUS -->
+
+<section class="section why">
+  <div class="container why-grid">
+
+    <div class="why-content reveal">
+      <div class="section-label" style="color:#75adff">Pourquoi FormaPro ?</div>
+
+      <h2>Plus qu'une formation, un véritable tremplin professionnel.</h2>
+
+      <p>
+        Nous croyons que chaque apprenant possède un potentiel à développer.
+        Notre approche met l'accent sur la pratique, l'accompagnement
+        et l'acquisition de compétences directement mobilisables.
+      </p>
+
+      <div class="why-list">
+
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <div>
+            <h4>Encadrement pédagogique</h4>
+            <p>Un accompagnement adapté à votre progression et à vos objectifs.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-laptop-code"></i></div>
+          <div>
+            <h4>Apprentissage pratique</h4>
+            <p>Des exercices et des projets pour développer des compétences concrètes.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-briefcase"></i></div>
+          <div>
+            <h4>Orientation professionnelle</h4>
+            <p>Des compétences pensées pour les besoins du monde professionnel.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="why-visual reveal">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=85" alt="Travail collaboratif">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85" alt="Apprentissage numérique">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=85" alt="Groupe d'apprenants">
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=85" alt="Formation professionnelle">
+    </div>
+
+  </div>
+</section>
+
+<!-- TEMOIGNAGES -->
+
+<section class="section testimonials">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="section-label">Ils nous font confiance</div>
+      <h2>Leurs expériences parlent pour nous.</h2>
+      <p>Découvrez les retours de personnes ayant suivi nos parcours de formation.</p>
+    </div>
+
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>
+          « La formation m'a permis de développer de nouvelles compétences
+          et de mieux comprendre les outils du marketing digital.
+          L'approche pratique a été particulièrement utile. »
+        </p>
+        <div class="testimonial-client">
+          <div class="client-avatar"><i class="fas fa-user"></i></div>
+          <div>
+            <h4>Fatou Ndiaye</h4>
+            <span>Apprenante en marketing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>
+          « J'ai apprécié la pédagogie et l'accompagnement.
+          Les exercices pratiques m'ont aidé à mieux comprendre
+          le développement web et à réaliser mes premiers projets. »
+        </p>
+        <div class="testimonial-client">
+          <div class="client-avatar"><i class="fas fa-user"></i></div>
+          <div>
+            <h4>Moussa Diallo</h4>
+            <span>Apprenant en développement</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>
+          « Une expérience enrichissante qui m'a permis de structurer
+          mon projet entrepreneurial et de mieux utiliser les outils
+          numériques dans mon activité. »
+        </p>
+        <div class="testimonial-client">
+          <div class="client-avatar"><i class="fas fa-user"></i></div>
+          <div>
+            <h4>Aminata Fall</h4>
+            <span>Apprenante en entrepreneuriat</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+
+<section class="section" id="galerie">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="section-label">Notre environnement</div>
+      <h2>Un environnement propice à l'apprentissage.</h2>
+      <p>Découvrez un aperçu de la vie pédagogique, de la collaboration et de l'apprentissage.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1000&q=85" alt="Bibliothèque et espace d'apprentissage">
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85" alt="Apprentissage informatique">
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=85" alt="Travail en équipe">
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85" alt="Collaboration professionnelle">
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=85" alt="Atelier de formation">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PREINSCRIPTION -->
+
+<section class="section registration" id="preinscription">
+  <div class="container registration-grid">
+
+    <div class="registration-content reveal">
+      <div class="section-label" style="color:#76b0ff">Inscrivez-vous</div>
+
+      <h2>Votre prochaine réussite commence par une inscription.</h2>
+
+      <p>
+        Faites le premier pas vers vos objectifs professionnels.
+        Remplissez le formulaire de pré-inscription et notre équipe
+        vous contactera pour vous communiquer les prochaines étapes.
+      </p>
+
+      <div class="registration-benefits">
+        <div><i class="fas fa-check-circle"></i> Choisissez votre domaine de formation</div>
+        <div><i class="fas fa-check-circle"></i> Recevez les informations sur le programme</div>
+        <div><i class="fas fa-check-circle"></i> Échangez avec notre équipe pédagogique</div>
+      </div>
+    </div>
+
+    <form class="registration-form reveal" id="registrationForm">
+
+      <h3>Pré-inscription</h3>
+      <p>Complétez vos informations pour être recontacté.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="studentName">Nom complet *</label>
+          <input type="text" id="studentName" placeholder="Votre nom" required>
+        </div>
+
+        <div class="form-group">
+          <label for="studentPhone">Téléphone *</label>
+          <input type="tel" id="studentPhone" placeholder="Votre numéro" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="studentEmail">Adresse email *</label>
+        <input type="email" id="studentEmail" placeholder="exemple@email.com" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="studentFormation">Formation souhaitée *</label>
+          <select id="studentFormation" required>
+            <option value="">Choisir une formation</option>
+            <option>Développement Web</option>
+            <option>Marketing Digital</option>
+            <option>Graphisme</option>
+            <option>Bureautique</option>
+            <option>IA Générative</option>
+            <option>Entrepreneuriat</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="studentLevel">Niveau actuel</label>
+          <select id="studentLevel">
+            <option value="">Sélectionner</option>
+            <option>Débutant</option>
+            <option>Intermédiaire</option>
+            <option>Avancé</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="studentMessage">Votre objectif</label>
+        <textarea id="studentMessage" placeholder="Parlez-nous de vos objectifs..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">
+        Envoyer ma pré-inscription <i class="fas fa-arrow-right"></i>
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-content reveal">
+      <div class="section-label">Contactez-nous</div>
+
+      <h2>Nous sommes à votre écoute.</h2>
+
+      <p>
+        Une question sur nos programmes, les modalités d'inscription
+        ou nos formations ? Notre équipe est disponible pour vous
+        apporter les informations nécessaires.
+      </p>
+
+      <div class="contact-details">
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <h4>Téléphone / WhatsApp</h4>
+            <p>+221 70 575 48 56</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <p>oury16719@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+          <div>
+            <h4>Localisation</h4>
+            <p>Dakar, Sénégal</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <h3>Envoyez-nous un message</h3>
+
+      <div class="form-group">
+        <label for="contactName">Votre nom</label>
+        <input type="text" id="contactName" placeholder="Nom complet" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contactEmail">Votre email</label>
+        <input type="email" id="contactEmail" placeholder="Votre email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contactSubject">Sujet</label>
+        <input type="text" id="contactSubject" placeholder="Objet de votre message" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contactMessage">Message</label>
+        <textarea id="contactMessage" placeholder="Votre message..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">
+        Envoyer le message <i class="fas fa-paper-plane"></i>
+      </button>
+    </form>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#accueil" class="logo">
+          <span class="logo-symbol">F</span>FORMA<span>PRO</span> ACADEMY
+        </a>
+
+        <p>
+          Développez votre potentiel, maîtrisez de nouvelles compétences
+          et construisez votre avenir professionnel avec FormaPro Academy.
+        </p>
+
+        <div class="footer-socials">
+          <a href="https://wa.me/221705754856" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:oury16719@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+221705754856" aria-label="Téléphone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">Notre centre</a>
+        <a href="#formations">Formations</a>
+        <a href="#formateurs">Formateurs</a>
+        <a href="#galerie">Galerie</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Formations</h4>
+        <a href="#formations">Développement Web</a>
+        <a href="#formations">Marketing Digital</a>
+        <a href="#formations">Graphisme</a>
+        <a href="#formations">Bureautique</a>
+        <a href="#formations">IA Générative</a>
+        <a href="#formations">Entrepreneuriat</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Informations</h4>
+        <a href="#preinscription">Pré-inscription</a>
+        <a href="#contact">Nous contacter</a>
+        <a href="tel:+221705754856">+221 70 575 48 56</a>
+        <a href="mailto:oury16719@gmail.com">Notre email</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> FormaPro Academy. Tous droits réservés.</span>
+      <span>Former aujourd'hui. Réussir demain.</span>
+    </div>
+
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOTTANT -->
+
+<a href="https://wa.me/221705754856?text=Bonjour%20FormaPro%20Academy%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20formations."
+   class="whatsapp-float"
+   target="_blank"
+   aria-label="Contacter FormaPro Academy sur WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+// MENU MOBILE
+
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+
+  const icon = menuToggle.querySelector('i');
+  icon.classList.toggle('fa-bars');
+  icon.classList.toggle('fa-times');
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+
+    const icon = menuToggle.querySelector('i');
+    icon.classList.add('fa-bars');
+    icon.classList.remove('fa-times');
+  });
+});
+
+// NAVIGATION FIXE
+
+window.addEventListener('scroll', () => {
+  document.getElementById('header').classList.toggle(
+    'scrolled',
+    window.scrollY > 40
+  );
+});
+
+// ANIMATIONS
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(element => {
+  observer.observe(element);
+});
+
+// OUVERTURE WHATSAPP
+
+function sendWhatsApp(message) {
+  const url = 'https://wa.me/221705754856?text=' + encodeURIComponent(message);
+  window.open(url, '_blank');
+}
+
+// FORMULAIRE DE PRE-INSCRIPTION
+
+document.getElementById('registrationForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('studentName').value.trim();
+  const phone = document.getElementById('studentPhone').value.trim();
+  const email = document.getElementById('studentEmail').value.trim();
+  const formation = document.getElementById('studentFormation').value;
+  const level = document.getElementById('studentLevel').value || 'Non précisé';
+  const message = document.getElementById('studentMessage').value.trim() || 'Aucun commentaire';
+
+  if (!name || !phone || !email || !formation) {
+    alert('Veuillez remplir tous les champs obligatoires.');
+    return;
+  }
+
+  const text = `Bonjour FormaPro Academy !
+
+DEMANDE DE PRE-INSCRIPTION
+
+Nom : ${name}
+Téléphone : ${phone}
+Email : ${email}
+Formation : ${formation}
+Niveau : ${level}
+
+Objectif :
+${message}
+
+Je souhaite obtenir des informations sur les prochaines étapes de mon inscription.`;
+
+  sendWhatsApp(text);
+});
+
+// FORMULAIRE DE CONTACT
+
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('contactName').value.trim();
+  const email = document.getElementById('contactEmail').value.trim();
+  const subject = document.getElementById('contactSubject').value.trim();
+  const message = document.getElementById('contactMessage').value.trim();
+
+  if (!name || !email || !subject || !message) {
+    alert('Veuillez remplir tous les champs.');
+    return;
+  }
+
+  const text = `Bonjour FormaPro Academy !
+
+Nom : ${name}
+Email : ${email}
+Sujet : ${subject}
+
+Message :
+${message}`;
+
+  sendWhatsApp(text);
+});
+
+// ANNEE AUTOMATIQUE
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
