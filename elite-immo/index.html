@@ -1,0 +1,1295 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Elite Immo - Découvrez une sélection exclusive de villas, appartements et propriétés de prestige.">
+<title>Elite Immo | L'immobilier d'exception</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+  --black: #080d16;
+  --dark: #101a2a;
+  --blue: #1769e0;
+  --blue-light: #4d91ff;
+  --white: #ffffff;
+  --muted: #8c98a9;
+  --bg: #f5f7fa;
+  --gold: #c5a66a;
+  --font: 'DM Sans', sans-serif;
+  --serif: 'Playfair Display', serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--black);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; }
+img { width: 100%; display: block; object-fit: cover; }
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+.section {
+  padding: 105px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.eyebrow {
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  font-family: var(--serif);
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 600;
+}
+
+.section-heading p {
+  color: #7b8492;
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+/* NAVIGATION */
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: .3s;
+}
+
+header.scrolled {
+  background: rgba(8,13,22,.97);
+  box-shadow: 0 5px 25px #0002;
+}
+
+.navbar {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: white;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo span { color: var(--blue-light); }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #e5eaf2;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.nav-links a:hover { color: var(--blue-light); }
+
+.nav-contact {
+  background: var(--blue);
+  color: white !important;
+  padding: 13px 22px;
+  border-radius: 3px;
+}
+
+.menu-toggle {
+  display: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  height: 100vh;
+  min-height: 650px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(5,10,19,.88), rgba(5,10,19,.25)),
+    url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2200&q=90') center/cover;
+}
+
+.hero-content {
+  color: white;
+  max-width: 760px;
+  padding-top: 65px;
+  animation: fadeUp 1s ease;
+}
+
+.hero-label {
+  color: #9dc3ff;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(48px, 7vw, 82px);
+  line-height: 1.12;
+  font-weight: 500;
+}
+
+.hero h1 span { color: #77aaff; }
+
+.hero-content p {
+  max-width: 490px;
+  color: #d5dce8;
+  line-height: 1.9;
+  margin: 25px 0 35px;
+  font-size: 15px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 27px;
+  background: var(--blue);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  border-radius: 3px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #0752c2;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px #1769e044;
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+/* STATS */
+
+.stats {
+  background: var(--dark);
+  color: white;
+  padding: 45px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+}
+
+.stat {
+  text-align: center;
+  border-right: 1px solid #ffffff20;
+}
+
+.stat:last-child { border: none; }
+
+.stat h3 {
+  font-family: var(--serif);
+  font-size: 43px;
+  color: #76aaff;
+}
+
+.stat p {
+  color: #aeb8c8;
+  font-size: 12px;
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+/* PROPERTIES */
+
+.properties { background: var(--bg); }
+
+.property-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 27px;
+}
+
+.property-card {
+  background: white;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: .4s;
+  box-shadow: 0 8px 30px #101a2a09;
+}
+
+.property-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 20px 40px #101a2a18;
+}
+
+.property-image {
+  height: 245px;
+  position: relative;
+  overflow: hidden;
+}
+
+.property-image img {
+  height: 100%;
+  transition: .6s;
+}
+
+.property-card:hover .property-image img {
+  transform: scale(1.07);
+}
+
+.property-tag {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: var(--blue);
+  color: white;
+  font-size: 10px;
+  padding: 8px 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.property-body { padding: 23px; }
+
+.property-price {
+  color: var(--blue);
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.property-body h3 {
+  font-family: var(--serif);
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.property-location {
+  color: #8993a1;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.property-features {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-top: 1px solid #edf0f4;
+  border-bottom: 1px solid #edf0f4;
+  color: #687486;
+  font-size: 11px;
+}
+
+.property-features i {
+  color: var(--blue);
+  margin-right: 5px;
+}
+
+.property-whatsapp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  background: #0b9b62;
+  color: white;
+  padding: 13px;
+  margin-top: 17px;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.property-whatsapp:hover { background: #087d4e; }
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  height: 520px;
+  border-radius: 4px;
+}
+
+.about-image::after {
+  content: '';
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border: 3px solid var(--blue);
+  bottom: -17px;
+  right: -17px;
+  z-index: -1;
+}
+
+.about-content h2 {
+  font-family: var(--serif);
+  font-size: 43px;
+  line-height: 1.25;
+  margin-bottom: 22px;
+}
+
+.about-content > p {
+  color: #758092;
+  line-height: 1.9;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.advantages {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.advantage {
+  display: flex;
+  gap: 13px;
+}
+
+.advantage-icon {
+  min-width: 43px;
+  height: 43px;
+  background: #eaf2ff;
+  color: var(--blue);
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+}
+
+.advantage h4 { font-size: 13px; margin-bottom: 6px; }
+.advantage p { font-size: 11px; color: #8791a0; line-height: 1.6; }
+
+/* BANNER */
+
+.banner {
+  padding: 90px 0;
+  color: white;
+  background:
+    linear-gradient(#081323dd,#081323dd),
+    url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85') center/cover;
+  text-align: center;
+}
+
+.banner h2 {
+  font-family: var(--serif);
+  font-size: clamp(32px,5vw,48px);
+  margin-bottom: 15px;
+}
+
+.banner p {
+  color: #c3ccda;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* TESTIMONIALS */
+
+.testimonials { background: var(--bg); }
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.testimonial {
+  background: white;
+  padding: 32px;
+  border-radius: 4px;
+  box-shadow: 0 5px 25px #00000006;
+}
+
+.stars { color: var(--gold); font-size: 13px; margin-bottom: 18px; }
+
+.testimonial > p {
+  color: #687486;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.client {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.client-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e9f0fc;
+  color: var(--blue);
+  display: grid;
+  place-items: center;
+}
+
+.client h4 { font-size: 12px; }
+.client span { color: #929baa; font-size: 10px; }
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 70px;
+}
+
+.contact-info h2 {
+  font-family: var(--serif);
+  font-size: 39px;
+  margin-bottom: 17px;
+}
+
+.contact-info > p {
+  color: #8490a0;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 17px;
+  margin-bottom: 27px;
+  align-items: center;
+}
+
+.contact-item i {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  color: var(--blue);
+  background: #eaf2ff;
+  border-radius: 4px;
+}
+
+.contact-item h4 { font-size: 13px; margin-bottom: 5px; }
+.contact-item p { color: #8590a0; font-size: 12px; }
+
+.contact-form {
+  background: var(--bg);
+  padding: 35px;
+  border-radius: 5px;
+}
+
+.contact-form h3 {
+  font-family: var(--serif);
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.form-group { margin-bottom: 17px; }
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e2e7ee;
+  background: white;
+  outline: none;
+  font-family: var(--font);
+  font-size: 12px;
+  border-radius: 3px;
+  transition: .3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--blue);
+}
+
+.form-group textarea {
+  height: 125px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--black);
+  color: white;
+  padding: 70px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 45px;
+  padding-bottom: 45px;
+}
+
+.footer-brand p {
+  color: #8994a4;
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 20px;
+  max-width: 280px;
+}
+
+.footer-column h4 {
+  font-size: 13px;
+  margin-bottom: 23px;
+}
+
+.footer-column a {
+  display: block;
+  color: #929cac;
+  font-size: 12px;
+  margin-bottom: 15px;
+  transition: .3s;
+}
+
+.footer-column a:hover { color: var(--blue-light); }
+
+.socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 23px;
+}
+
+.socials a {
+  width: 36px;
+  height: 36px;
+  background: #172235;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.copyright {
+  border-top: 1px solid #ffffff15;
+  padding-top: 25px;
+  text-align: center;
+  color: #778294;
+  font-size: 11px;
+}
+
+/* WHATSAPP FLOATING */
+
+.floating-whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 58px;
+  height: 58px;
+  background: #18bd72;
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  z-index: 999;
+  box-shadow: 0 6px 25px #18bd7255;
+  transition: .3s;
+  animation: pulse 2s infinite;
+}
+
+.floating-whatsapp:hover { transform: scale(1.1); }
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(35px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%,100% { box-shadow: 0 0 0 0 #18bd7240; }
+  50% { box-shadow: 0 0 0 13px #18bd7200; }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  .nav-links {
+    gap: 18px;
+  }
+
+  .property-grid { grid-template-columns: repeat(2,1fr); }
+
+  .about-grid { gap: 45px; }
+
+  .contact-grid { gap: 35px; }
+
+  .footer-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width: 650px) {
+  .navbar { height: 72px; }
+
+  .menu-toggle { display: block; }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    background: #080d16;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 15px 5% 25px;
+    gap: 0;
+    display: none;
+  }
+
+  .nav-links.active { display: flex; }
+
+  .nav-links li { padding: 15px 0; }
+
+  .nav-contact {
+    display: inline-block;
+    text-align: center;
+  }
+
+  .hero { min-height: 650px; }
+
+  .hero h1 { font-size: 48px; }
+
+  .stats-grid { gap: 20px; }
+
+  .stat h3 { font-size: 30px; }
+
+  .stat p { font-size: 9px; }
+
+  .property-grid,
+  .testimonial-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section { padding: 75px 0; }
+
+  .about-image img { height: 350px; }
+
+  .about-content h2 { font-size: 34px; }
+
+  .advantages { gap: 20px 10px; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 35px 20px; }
+
+  .contact-form { padding: 23px; }
+
+  .floating-whatsapp {
+    right: 16px;
+    bottom: 16px;
+  }
+}
+
+@media(max-width: 380px) {
+  .advantages { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .stat { border: none; }
+}
+</style>
+</head>
+
+<body>
+
+<header id="header">
+  <nav class="navbar container">
+    <a href="#" class="logo">ELITE<span> IMMO.</span></a>
+
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#biens">Nos biens</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#temoignages">Témoignages</a></li>
+      <li><a href="#contact" class="nav-contact">Nous contacter</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="accueil">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-label">L'excellence immobilière</div>
+      <h1>L'art de vivre<br>dans <span>l'exception.</span></h1>
+      <p>
+        Découvrez une nouvelle dimension de l'immobilier.
+        Des propriétés prestigieuses sélectionnées avec exigence
+        pour ceux qui recherchent l'excellence.
+      </p>
+      <a href="#biens" class="btn">
+        Découvrir nos propriétés <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll">DÉFILER POUR EXPLORER ↓</div>
+</section>
+
+<!-- STATISTIQUES -->
+
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat">
+      <h3>500+</h3>
+      <p>BIENS IMMOBILIERS</p>
+    </div>
+    <div class="stat">
+      <h3>1200+</h3>
+      <p>CLIENTS SATISFAITS</p>
+    </div>
+    <div class="stat">
+      <h3>15+</h3>
+      <p>ANNÉES D'EXPÉRIENCE</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+
+<section class="section properties" id="biens">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="eyebrow">Notre sélection exclusive</div>
+      <h2>Des biens d'exception</h2>
+      <p>Des propriétés uniques pour des projets extraordinaires.</p>
+    </div>
+
+    <div class="property-grid">
+
+      <article class="property-card reveal">
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=85" alt="Villa de luxe">
+          <span class="property-tag">Villa prestige</span>
+        </div>
+        <div class="property-body">
+          <div class="property-price">250 000 000 FCFA</div>
+          <h3>Villa Signature</h3>
+          <div class="property-location"><i class="fas fa-map-marker-alt"></i> Almadies, Dakar</div>
+          <div class="property-features">
+            <span><i class="fas fa-expand"></i> 450 m²</span>
+            <span><i class="fas fa-bed"></i> 5 chambres</span>
+            <span><i class="fas fa-bath"></i> 4 bains</span>
+          </div>
+          <a class="property-whatsapp" href="https://wa.me/221705754856?text=Bonjour%20Elite%20Immo%2C%20je%20souhaite%20des%20informations%20sur%20la%20Villa%20Signature." target="_blank">
+            <i class="fab fa-whatsapp"></i> Demander des informations
+          </a>
+        </div>
+      </article>
+
+      <article class="property-card reveal">
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Appartement moderne">
+          <span class="property-tag">Appartement</span>
+        </div>
+        <div class="property-body">
+          <div class="property-price">85 000 000 FCFA</div>
+          <h3>Résidence Horizon</h3>
+          <div class="property-location"><i class="fas fa-map-marker-alt"></i> Plateau, Dakar</div>
+          <div class="property-features">
+            <span><i class="fas fa-expand"></i> 180 m²</span>
+            <span><i class="fas fa-bed"></i> 3 chambres</span>
+            <span><i class="fas fa-bath"></i> 2 bains</span>
+          </div>
+          <a class="property-whatsapp" href="https://wa.me/221705754856?text=Bonjour%20Elite%20Immo%2C%20je%20souhaite%20des%20informations%20sur%20la%20Residence%20Horizon." target="_blank">
+            <i class="fab fa-whatsapp"></i> Demander des informations
+          </a>
+        </div>
+      </article>
+
+      <article class="property-card reveal">
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Duplex moderne">
+          <span class="property-tag">Duplex</span>
+        </div>
+        <div class="property-body">
+          <div class="property-price">145 000 000 FCFA</div>
+          <h3>Duplex Prestige</h3>
+          <div class="property-location"><i class="fas fa-map-marker-alt"></i> Ngor, Dakar</div>
+          <div class="property-features">
+            <span><i class="fas fa-expand"></i> 280 m²</span>
+            <span><i class="fas fa-bed"></i> 4 chambres</span>
+            <span><i class="fas fa-bath"></i> 3 bains</span>
+          </div>
+          <a class="property-whatsapp" href="https://wa.me/221705754856?text=Bonjour%20Elite%20Immo%2C%20je%20souhaite%20des%20informations%20sur%20le%20Duplex%20Prestige." target="_blank">
+            <i class="fab fa-whatsapp"></i> Demander des informations
+          </a>
+        </div>
+      </article>
+
+      <article class="property-card reveal">
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85" alt="Terrain immobilier">
+          <span class="property-tag">Terrain</span>
+        </div>
+        <div class="property-body">
+          <div class="property-price">65 000 000 FCFA</div>
+          <h3>Terrain Signature</h3>
+          <div class="property-location"><i class="fas fa-map-marker-alt"></i> Diamniadio, Sénégal</div>
+          <div class="property-features">
+            <span><i class="fas fa-expand"></i> 600 m²</span>
+            <span><i class="fas fa-file-alt"></i> Titre foncier</span>
+          </div>
+          <a class="property-whatsapp" href="https://wa.me/221705754856?text=Bonjour%20Elite%20Immo%2C%20je%20souhaite%20des%20informations%20sur%20le%20Terrain%20Signature." target="_blank">
+            <i class="fab fa-whatsapp"></i> Demander des informations
+          </a>
+        </div>
+      </article>
+
+      <article class="property-card reveal">
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Bureau professionnel">
+          <span class="property-tag">Bureau</span>
+        </div>
+        <div class="property-body">
+          <div class="property-price">120 000 000 FCFA</div>
+          <h3>Business Center</h3>
+          <div class="property-location"><i class="fas fa-map-marker-alt"></i> Point E, Dakar</div>
+          <div class="property-features">
+            <span><i class="fas fa-expand"></i> 320 m²</span>
+            <span><i class="fas fa-building"></i> Professionnel</span>
+          </div>
+          <a class="property-whatsapp" href="https://wa.me/221705754856?text=Bonjour%20Elite%20Immo%2C%20je%20souhaite%20des%20informations%20sur%20le%20Business%20Center." target="_blank">
+            <i class="fab fa-whatsapp"></i> Demander des informations
+          </a>
+        </div>
+      </article>
+
+      <article class="property-card reveal">
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Résidence haut de gamme">
+          <span class="property-tag">Résidence</span>
+        </div>
+        <div class="property-body">
+          <div class="property-price">180 000 000 FCFA</div>
+          <h3>Résidence Émeraude</h3>
+          <div class="property-location"><i class="fas fa-map-marker-alt"></i> Saly, Sénégal</div>
+          <div class="property-features">
+            <span><i class="fas fa-expand"></i> 350 m²</span>
+            <span><i class="fas fa-bed"></i> 4 chambres</span>
+            <span><i class="fas fa-swimming-pool"></i> Piscine</span>
+          </div>
+          <a class="property-whatsapp" href="https://wa.me/221705754856?text=Bonjour%20Elite%20Immo%2C%20je%20souhaite%20des%20informations%20sur%20la%20Residence%20Emeraude." target="_blank">
+            <i class="fab fa-whatsapp"></i> Demander des informations
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI NOUS CHOISIR -->
+
+<section class="section" id="apropos">
+  <div class="container about-grid">
+
+    <div class="about-image reveal">
+      <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1000&q=85" alt="Architecture de prestige">
+    </div>
+
+    <div class="about-content reveal">
+      <div class="eyebrow">Pourquoi Elite Immo</div>
+      <h2>Votre confiance mérite l'excellence.</h2>
+      <p>
+        Elite Immo accompagne les particuliers et les investisseurs
+        dans leurs projets immobiliers. Notre ambition : transformer
+        chaque recherche en une expérience exceptionnelle grâce à
+        notre expertise et notre exigence.
+      </p>
+
+      <div class="advantages">
+        <div class="advantage">
+          <div class="advantage-icon"><i class="fas fa-gem"></i></div>
+          <div>
+            <h4>Biens exclusifs</h4>
+            <p>Une sélection de propriétés de qualité.</p>
+          </div>
+        </div>
+
+        <div class="advantage">
+          <div class="advantage-icon"><i class="fas fa-user-tie"></i></div>
+          <div>
+            <h4>Expertise</h4>
+            <p>Un accompagnement professionnel.</p>
+          </div>
+        </div>
+
+        <div class="advantage">
+          <div class="advantage-icon"><i class="fas fa-shield-alt"></i></div>
+          <div>
+            <h4>Transparence</h4>
+            <p>Des démarches claires et sécurisées.</p>
+          </div>
+        </div>
+
+        <div class="advantage">
+          <div class="advantage-icon"><i class="fas fa-headset"></i></div>
+          <div>
+            <h4>Disponibilité</h4>
+            <p>Une équipe à votre écoute.</p>
+          </div>
+        </div>
+      </div>
+
+      <br>
+      <a href="#contact" class="btn">Parlons de votre projet <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+  </div>
+</section>
+
+<!-- BANNER -->
+
+<section class="banner">
+  <div class="container reveal">
+    <div class="eyebrow" style="color:#9dc3ff">Votre prochain chapitre commence ici</div>
+    <h2>Le bien de vos rêves vous attend.</h2>
+    <p>Confiez-nous votre projet immobilier et bénéficiez d'un accompagnement privilégié.</p>
+    <a href="#contact" class="btn">Prendre rendez-vous <i class="fas fa-arrow-right"></i></a>
+  </div>
+</section>
+
+<!-- TEMOIGNAGES -->
+
+<section class="section testimonials" id="temoignages">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="eyebrow">Ils nous font confiance</div>
+      <h2>La satisfaction au cœur de notre métier</h2>
+      <p>La confiance de nos clients est notre plus belle réussite.</p>
+    </div>
+
+    <div class="testimonial-grid">
+
+      <div class="testimonial reveal">
+        <div class="stars">★★★★★</div>
+        <p>« Une expérience remarquable. L'équipe a parfaitement compris mes attentes et m'a accompagné avec professionnalisme dans mon acquisition. »</p>
+        <div class="client">
+          <div class="client-avatar"><i class="fas fa-user"></i></div>
+          <div>
+            <h4>Amadou S.</h4>
+            <span>Acquéreur immobilier</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial reveal">
+        <div class="stars">★★★★★</div>
+        <p>« Un accompagnement sérieux, une communication fluide et une excellente connaissance du marché. Je recommande vivement leurs services. »</p>
+        <div class="client">
+          <div class="client-avatar"><i class="fas fa-user"></i></div>
+          <div>
+            <h4>Fatou D.</h4>
+            <span>Investisseuse</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial reveal">
+        <div class="stars">★★★★★</div>
+        <p>« J'ai trouvé le bien idéal grâce à leur équipe. Tout s'est déroulé avec transparence et efficacité. Une véritable expérience premium. »</p>
+        <div class="client">
+          <div class="client-avatar"><i class="fas fa-user"></i></div>
+          <div>
+            <h4>Moussa B.</h4>
+            <span>Client propriétaire</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-info reveal">
+      <div class="eyebrow">Restons en contact</div>
+      <h2>Parlons de votre projet immobilier.</h2>
+      <p>
+        Vous recherchez un bien, souhaitez vendre ou investir ?
+        Notre équipe est disponible pour étudier votre projet.
+      </p>
+
+      <div class="contact-item">
+        <i class="fas fa-phone-alt"></i>
+        <div>
+          <h4>Téléphone</h4>
+          <p>+221 70 575 48 56</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <h4>Email</h4>
+          <p>oury16719@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <h4>Localisation</h4>
+          <p>Dakar, Sénégal</p>
+        </div>
+      </div>
+
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <h3>Envoyez-nous un message</h3>
+
+      <div class="form-group">
+        <input type="text" id="name" placeholder="Votre nom complet" required>
+      </div>
+
+      <div class="form-group">
+        <input type="email" id="email" placeholder="Votre adresse email" required>
+      </div>
+
+      <div class="form-group">
+        <input type="tel" id="phone" placeholder="Votre numéro de téléphone" required>
+      </div>
+
+      <div class="form-group">
+        <textarea id="message" placeholder="Décrivez votre projet immobilier..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn">
+        Envoyer le message <i class="fas fa-paper-plane"></i>
+      </button>
+    </form>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#" class="logo">ELITE<span> IMMO.</span></a>
+        <p>
+          L'immobilier d'exception mérite un accompagnement
+          à la hauteur de vos ambitions. Votre partenaire
+          immobilier de confiance.
+        </p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <a href="#accueil">Accueil</a>
+        <a href="#biens">Nos propriétés</a>
+        <a href="#apropos">À propos</a>
+        <a href="#temoignages">Témoignages</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Nos services</h4>
+        <a href="#biens">Achat immobilier</a>
+        <a href="#contact">Vente immobilière</a>
+        <a href="#contact">Location</a>
+        <a href="#contact">Investissement</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <a href="tel:+221705754856">+221 70 575 48 56</a>
+        <a href="mailto:oury16719@gmail.com">Notre email</a>
+        <a href="#contact">Dakar, Sénégal</a>
+        <a href="https://wa.me/221705754856" target="_blank">WhatsApp</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Elite Immo. Tous droits réservés.
+      | Conçu avec excellence.
+    </div>
+
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOTTANT -->
+
+<a href="https://wa.me/221705754856?text=Bonjour%20Elite%20Immo%2C%20je%20souhaite%20obtenir%20des%20informations."
+   class="floating-whatsapp"
+   target="_blank"
+   aria-label="Contacter Elite Immo sur WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+// NAVIGATION MOBILE
+
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+
+  const icon = menuToggle.querySelector('i');
+  icon.classList.toggle('fa-bars');
+  icon.classList.toggle('fa-times');
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+    menuToggle.querySelector('i').classList.add('fa-bars');
+    menuToggle.querySelector('i').classList.remove('fa-times');
+  });
+});
+
+// NAVBAR AU SCROLL
+
+window.addEventListener('scroll', () => {
+  document.getElementById('header').classList.toggle(
+    'scrolled',
+    window.scrollY > 50
+  );
+});
+
+// ANIMATIONS AU DÉFILEMENT
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(element => {
+  observer.observe(element);
+});
+
+// FORMULAIRE WHATSAPP
+
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  if (!name || !email || !phone || !message) {
+    alert('Veuillez remplir tous les champs.');
+    return;
+  }
+
+  const text = `Bonjour Elite Immo !
+
+Nom : ${name}
+Email : ${email}
+Téléphone : ${phone}
+
+Mon projet :
+${message}`;
+
+  const url = 'https://wa.me/221705754856?text=' + encodeURIComponent(text);
+
+  window.open(url, '_blank');
+});
+
+// ANNÉE AUTOMATIQUE
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
